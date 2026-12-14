@@ -1,0 +1,26 @@
+# Segreti: MAI su Git
+.env
+.env.*
+!.env.example
+*.pem
+id_*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# Test e strumenti
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor e sistema
+.vscode/
+.DS_Store
