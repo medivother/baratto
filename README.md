@@ -1,5 +1,5 @@
 # Baratto
-Marketplace C2C di fantasia per allenarmi sullo stack del nuovo lavoro.
+Marketplace C2C per la compravendita di attrezzatura sportiva usata.
 
 ## Setup
 1. Copia `.env.example` in `.env` e inserisci i valori reali.
