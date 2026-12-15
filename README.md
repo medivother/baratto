@@ -1,4 +1,5 @@
 # Baratto
+Marketplace C2C di usato sportivo: palestra personale per lo stack Django + GCP.
 Marketplace C2C per la compravendita di attrezzatura sportiva usata.
 
 ## Setup
