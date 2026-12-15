@@ -1,5 +1,5 @@
 # Baratto
-Marketplace C2C per la compravendita di attrezzatura sportiva usata.
+Marketplace C2C tra privati, progetto di allenamento sullo stack del team.
 
 ## Setup
 1. Copia `.env.example` in `.env` e inserisci i valori reali.
