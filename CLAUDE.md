@@ -1,8 +1,8 @@
 # CLAUDE.md
 
 ## Progetto
-Baratto: app C2C per barattare oggetti tra persone, senza denaro.
-Il valore di un oggetto dipende da quanto serve l'oggetto ricevuto in cambio, non dal prezzo.
+Baratto: marketplace C2C per comprare e vendere attrezzatura sportiva usata tra privati.
+Gestisce prezzi, ordini e pagamenti (Stripe in modalità test).
 È un progetto di allenamento: architettura, strumenti e flusso devono rispecchiare quelli dell'azienda.
 Non proporre alternative allo stack sotto.
 
@@ -24,7 +24,7 @@ Non proporre alternative allo stack sotto.
 
 ## Processo Git
 - `main` e `stage` sono protetti: niente push diretti, solo PR.
-- Crea ogni feature da `stage` in un branch `feat/<nome>`.
+- Crea ogni branch da `stage` aggiornato (`git pull`), con nome `<tipo>/<nome-breve>` (tipi: feat, fix, docs, chore, test, refactor).
 - Apri la PR verso `stage` solo a sviluppo e test completati.
 - Unisci con squash and merge: una feature = un commit su `stage`.
 - Per il rilascio apri una PR da `stage` a `main`.
@@ -32,7 +32,7 @@ Non proporre alternative allo stack sotto.
 
 ## Regole di sicurezza
 - Non fare mai commit, push o PR da solo: proponi e aspetta il mio ok.
-- Non eseguire mai reset, revert, cancellazioni o altre azioni irreversibili senza il mio permesso esplicito.
+- Non eseguire mai senza il mio permesso esplicito: `git reset --hard`, `git push --force`, `rm -rf`, `DROP` su database, cancellazione di branch e ogni altra azione irreversibile.
 
 ## Come lavorare con me
 - Parla in italiano.
