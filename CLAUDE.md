@@ -22,6 +22,14 @@ Non proporre alternative allo stack sotto.
 - In locale usa `.env` (mai committato); tieni `.env.example` aggiornato come modello.
 - Non committare mai `.env`, credenziali o chiavi crittografiche di alcun tipo.
 
+## Comandi
+Dalla radice del repo, con l'ambiente virtuale attivo (`source .venv/bin/activate`):
+- Installare le dipendenze: `pip install -r requirements.txt`
+- Avviare il server di sviluppo: `python manage.py runserver` (http://localhost:8000)
+- Creare le migrazioni dopo aver cambiato i modelli: `python manage.py makemigrations`
+- Applicare le migrazioni al database: `python manage.py migrate`
+- Eseguire i test: `pytest`
+
 ## Processo Git
 - `main` e `stage` sono protetti: niente push diretti, solo PR.
 - Crea ogni branch da `stage` aggiornato (`git pull`), con nome `<tipo>/<nome-breve>` (tipi: feat, fix, docs, chore, test, refactor).
